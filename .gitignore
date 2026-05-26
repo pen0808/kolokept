@@ -30,7 +30,7 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# Prisma SQLite database
+# Prisma
 /prisma/*.db
 /prisma/*.db-journal
 

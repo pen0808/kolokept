@@ -10,6 +10,7 @@
     "db:generate": "prisma generate",
     "db:push": "prisma db push",
     "db:seed": "node prisma/seed.mjs",
+    "postinstall": "prisma generate",
     "setup": "prisma generate && prisma db push"
   },
   "dependencies": {
